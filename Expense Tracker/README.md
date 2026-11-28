@@ -1,4 +1,4 @@
-💸 Spendly — Expense Tracker
+Spendly — Expense Tracker
 
 
 
@@ -6,7 +6,7 @@ Spendly is a sleek, modern, and lightweight web application designed to help use
 Built with HTML, CSS, and JavaScript, it provides a clean dashboard interface to track income, monitor expenses across categories, view spending breakdowns,
 and manage monthly budgets—all without bloated frameworks.
 
-✨ Features
+ Features
 
 
 
